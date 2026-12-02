@@ -22,10 +22,14 @@ issues and are worked in the open, against primary sources — use the
 
 Report vulnerabilities privately through GitHub's
 [report a vulnerability](https://github.com/fkkarakurt/katai2d/security/advisories/new)
-form. If you cannot use it, mail <email-removed@example.invalid> with
-`katai2d security` in the subject line.
+form.
 
 Include what a good bug report would include: the smallest input that
 demonstrates the problem, and what it does. You will get an acknowledgement
 within 7 days. Please keep the report private until a fix is released; you
 will be credited in the advisory unless you prefer otherwise.
+
+---
+
+_Modified from the original KATAI 2D file: the personal contact email address
+was removed._

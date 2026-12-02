@@ -1,5 +1,8 @@
 # KATAI 2D -- build, pack and VERIFY the katai2d wheel.
 #
+# Modified from the original KATAI 2D file: the author's email address was
+# removed from the package metadata; the author name is kept.
+#
 # The wheel is what `pip install katai2d` delivers: the _core extension built
 # from the 'wheel' preset (Release, Eigen solver -- no proprietary component,
 # no external DLL), the pure-Python package, and the `katai` console script
@@ -121,7 +124,7 @@ description = "Verification-first 2D geotechnical finite element analysis -- eng
 readme = "README.md"
 requires-python = "$requires"
 license = { text = "Apache-2.0" }
-authors = [{ name = "Fatih Kucukkarakurt", email = "email-removed@example.invalid" }]
+authors = [{ name = "Fatih Kucukkarakurt" }]
 dependencies = ["numpy"]
 classifiers = [
     "Development Status :: 4 - Beta",
