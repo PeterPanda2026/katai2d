@@ -1,3 +1,4 @@
+# Modified from the original KATAI 2D file: repository links point to this copy.
 name: Numerical result question
 description: A computed number differs from a published solution, another program, or your expectation.
 labels: ["question"]
@@ -9,7 +10,7 @@ body:
         category is resolved against primary sources, not by opinion. The more
         precisely you can point at the reference, the faster that goes. The
         cases the suite already pins are listed in the
-        [verification matrix](https://github.com/fkkarakurt/katai2d/blob/main/docs/validation/verification-matrix.md).
+        [verification matrix](https://github.com/PeterPanda2026/katai2d/blob/main/docs/validation/verification-matrix.md).
   - type: textarea
     id: case
     attributes:

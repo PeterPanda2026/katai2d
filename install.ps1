@@ -1,6 +1,9 @@
 # KATAI 2D -- install the self-contained CLI in one line:
 #
-#   irm https://raw.githubusercontent.com/fkkarakurt/katai2d/main/install.ps1 | iex
+# Modified from the original KATAI 2D file: the repository was changed to this copy,
+# which publishes no releases yet; use -ZipPath for a local zip.
+#
+#   irm https://raw.githubusercontent.com/PeterPanda2026/katai2d/main/install.ps1 | iex
 #
 # Downloads the latest release zip, verifies its published SHA-256, unpacks it
 # to %LOCALAPPDATA%\Programs\katai2d and puts that directory on the user PATH.
@@ -16,7 +19,7 @@ param(
 )
 
 $ErrorActionPreference = "Stop"
-$repo = "fkkarakurt/katai2d"
+$repo = "PeterPanda2026/katai2d"
 $dest = Join-Path $env:LOCALAPPDATA "Programs\katai2d"
 
 # Windows PowerShell 5.1 still defaults to TLS 1.0 on some builds; GitHub serves 1.2+ only.

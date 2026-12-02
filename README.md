@@ -1,6 +1,6 @@
 # KATAI 2D
 
-[![CI](https://github.com/fkkarakurt/katai2d/actions/workflows/ci.yml/badge.svg)](https://github.com/fkkarakurt/katai2d/actions/workflows/ci.yml)
+[![CI](https://github.com/PeterPanda2026/katai2d/actions/workflows/ci.yml/badge.svg)](https://github.com/PeterPanda2026/katai2d/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Cite](https://img.shields.io/badge/Cite-CITATION.cff-green.svg)](CITATION.cff)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20692282-blue.svg)](https://doi.org/10.5281/zenodo.20692282)
@@ -35,7 +35,7 @@ generated from the code and pinned to it by the test suite.
 
 Current release: **v0.9.0** (`.k2d` format v18).
 Windows x64. Both artifacts are on the
-[Releases](https://github.com/fkkarakurt/katai2d/releases) page.
+[Releases](https://github.com/PeterPanda2026/katai2d/releases) page.
 
 ### Command line
 
@@ -44,7 +44,7 @@ puts `katai` on your PATH. No admin rights, no dependencies: `katai.exe` is a
 single self-contained file.
 
 ```powershell
-irm https://raw.githubusercontent.com/fkkarakurt/katai2d/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/PeterPanda2026/katai2d/main/install.ps1 | iex
 ```
 
 Or download `katai2d-0.9.0-win64.zip` and unzip it anywhere.
@@ -486,3 +486,10 @@ or the archived record: [10.5281/zenodo.20692282](https://doi.org/10.5281/zenodo
 If a number looks wrong, the issue tracker has a dedicated *numerical result*
 template — state the computed value and the reference with its source, and it
 will be resolved against primary sources.
+
+---
+
+_Modified from the original KATAI 2D README: repository links point to this
+copy, which publishes no releases yet, so the release links and the one-line
+installer work only once releases are published here. Copyright notices and the
+citation record are unchanged._

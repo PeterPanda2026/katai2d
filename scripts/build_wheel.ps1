@@ -1,7 +1,8 @@
 # KATAI 2D -- build, pack and VERIFY the katai2d wheel.
 #
 # Modified from the original KATAI 2D file: the author's email address was
-# removed from the package metadata; the author name is kept.
+# removed from the package metadata and the repository links point to this
+# copy; the author name is kept.
 #
 # The wheel is what `pip install katai2d` delivers: the _core extension built
 # from the 'wheel' preset (Release, Eigen solver -- no proprietary component,
@@ -109,7 +110,7 @@ command line (``solve`` / ``validate`` / ``info``, documented exit codes).
 Units are fixed: kN, m, day.
 
 Documentation, examples and the verification matrix:
-https://github.com/fkkarakurt/katai2d
+https://github.com/PeterPanda2026/katai2d
 "@, $noBom)
 
 [System.IO.File]::WriteAllText("$root\pyproject.toml", @"
@@ -136,7 +137,7 @@ classifiers = [
 ]
 
 [project.urls]
-Repository = "https://github.com/fkkarakurt/katai2d"
+Repository = "https://github.com/PeterPanda2026/katai2d"
 
 [project.scripts]
 katai = "katai.cli:main"

@@ -1,4 +1,6 @@
 # KATAI 2D -- package the self-contained CLI for end users.
+#
+# Modified from the original KATAI 2D file: the repository link points to this copy.
 # Builds the 'release' preset (optimized, static CRT, Eigen solver backend:
 # no proprietary component and no runtime dependency at all -- every kernel
 # module links statically, so the distribution is katai.exe plus the license
@@ -43,7 +45,7 @@ the C runtime is linked statically, so the executable runs as-is on a
 machine with nothing installed. Exit codes and the .k2d input format are
 documented in the source repository:
 
-  https://github.com/fkkarakurt/katai2d
+  https://github.com/PeterPanda2026/katai2d
 
 Licensed under the Apache License 2.0 (see LICENSE); third-party notices
 in NOTICE.

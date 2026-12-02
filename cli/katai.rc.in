@@ -1,3 +1,5 @@
+// Modified from the original KATAI 2D file: CompanyName and the repository link were changed;
+// the copyright notice is unchanged.
 // Windows VERSIONINFO resource for the command-line executable (configured by CMake from
 // <katai/api/version.hpp>, so the binary and the program agree by construction).
 //
@@ -25,7 +27,7 @@ BEGIN
     BEGIN
         BLOCK "040904B0"   // U.S. English, Unicode
         BEGIN
-            VALUE "CompanyName",      "Fatih Kucukkarakurt"
+            VALUE "CompanyName",      "KATAI 2D"
             VALUE "FileDescription",  "KATAI 2D command line -- geotechnical finite element analysis"
             VALUE "FileVersion",      "@KATAI_VERSION@"
             VALUE "InternalName",     "katai"
@@ -33,7 +35,7 @@ BEGIN
             VALUE "OriginalFilename", "katai.exe"
             VALUE "ProductName",      "KATAI 2D"
             VALUE "ProductVersion",   "@KATAI_VERSION@"
-            VALUE "Comments",         "Open source: https://github.com/fkkarakurt/katai2d"
+            VALUE "Comments",         "Open source: https://github.com/PeterPanda2026/katai2d"
         END
     END
     BLOCK "VarFileInfo"

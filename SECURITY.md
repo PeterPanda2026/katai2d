@@ -21,7 +21,7 @@ issues and are worked in the open, against primary sources — use the
 ## How to report
 
 Report vulnerabilities privately through GitHub's
-[report a vulnerability](https://github.com/fkkarakurt/katai2d/security/advisories/new)
+[report a vulnerability](https://github.com/PeterPanda2026/katai2d/security/advisories/new)
 form.
 
 Include what a good bug report would include: the smallest input that
@@ -31,5 +31,6 @@ will be credited in the advisory unless you prefer otherwise.
 
 ---
 
-_Modified from the original KATAI 2D file: the personal contact email address
+_Modified from the original KATAI 2D file: the repository link points to this
+copy, and the personal contact email address
 was removed._
